@@ -1,14 +1,31 @@
 import numpy as np
 from scipy.optimize import minimize
 
+#          A
+#        |-------------------|
+#     __  ___________________
+#     |  |                   |
+#     |  |                   |
+#     |  |_ _ _ _ _ _ _ _ _ _|
+#     |  |                   |
+#     |  |                   |
+#  B  |  |_ _ _ _ _ _ _ _ _ _|
+#     |  |                   |
+#     |  |                   |
+#     |  |_ _ _ _ _ _ _ _ _ _|
+#     |  |                   |
+#     |  |                   |
+#    _|_ |___________________|
+#
+
 # Dimensions of the hall
-A = 15.0  # width of the hall
+A = 70.0  # width of the hall
 B = 30.0  # length of the hall
 H = 3.0  # height of the hall
-n = 0     # number of intermediate frames
+n = 0    # number of intermediate frames
 
 # Material properties
-E = 200.0 * 10 ** 6  # kPa
+E = 200.0 * 10 ** 6  # Pa
 G = 80.0  * 10 ** 6  # Pa
 rho = 2000.0         # kg/m3
 g = 9.81    # m/s2 - gravitational acceleration
@@ -20,9 +37,9 @@ f_c = 20.0 * 10 ** 3 # kPa
 f = 10.0  # kN/m2 zatížení na střeše
 
 # Initial parameters
-a_c = 0.1  # height of the column
-a_r = 0.6  # height of the rafter
-a_s = 0.04  # thickness of the slab
+a_c = 10      # height of the column
+a_r = 10      # height of the rafter
+a_s = 1     # thickness of the slab
 
 # Function to calculate the weight of the structure
 def objective(params):
@@ -82,10 +99,12 @@ def calculate_constraints(params):
     ]
 
 # Initial parameters
-initial_params = [a_c, a_r, a_s]
+[u_c, u_r, u_s] = calculate_utilizations([a_c, a_r, a_s])
+
+initial_params = [a_c*u_c, a_r*u_r, a_s*u_s]
 
 # Bounds for the parameters
-bounds = [(0.1, None), (0.1, None), (0.04, None)]
+bounds = [(0.1, 10), (0.1, 10), (0.04, 10)]
 
 # Define constraints for trust-constr method
 constraints = [{'type': 'ineq', 'fun': lambda x, i=i: calculate_constraints(x)[i]} for i in range(3)]
@@ -108,6 +127,7 @@ print(f'Utilization of the column: {util_c_opt:.2f}')
 print(f'Utilization of the rafter: {util_r_opt:.2f}')
 print(f'Utilization of the slab: {util_s_opt:.2f}')
 
+print(f'Initial parameters: {initial_params}')
 # Check if constraints are satisfied
 if util_c_opt <= 1.0 and util_r_opt <= 1.0 and util_s_opt <= 1.0:
     print("All constraints are satisfied.")
