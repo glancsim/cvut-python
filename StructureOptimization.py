@@ -1,48 +1,41 @@
 import numpy as np
 from scipy.optimize import minimize
 
-#          A
-#        |-------------------|
-#     __  ___________________
-#     |  |                   |
-#     |  |                   |
-#     |  |_ _ _ _ _ _ _ _ _ _|
-#     |  |                   |
-#     |  |                   |
-#  B  |  |_ _ _ _ _ _ _ _ _ _|
-#     |  |                   |
-#     |  |                   |
-#     |  |_ _ _ _ _ _ _ _ _ _|
-#     |  |                   |
-#     |  |                   |
-#    _|_ |___________________|
-#
-
 # Dimensions of the hall
-A = 70.0  # width of the hall
+A = 2.0  # width of the hall
 B = 30.0  # length of the hall
 H = 3.0  # height of the hall
-n = 0    # number of intermediate frames
+n = 0  # number of intermediate frames
 
 # Material properties
 E = 200.0 * 10 ** 6  # Pa
-G = 80.0  * 10 ** 6  # Pa
-rho = 2000.0         # kg/m3
-g = 9.81    # m/s2 - gravitational acceleration
+G = 80.0 * 10 ** 6  # Pa
+rho = 2000.0  # kg/m3
+g = 9.81  # m/s2 - gravitational acceleration
 rho_g = rho * g * 10 ** -3  # kN/m3
-f_t = 20.0 * 10 ** 3 # kPa
-f_c = 20.0 * 10 ** 3 # kPa
+f_t = 20.0 * 10 ** 3  # kPa
+f_c = 20.0 * 10 ** 3  # kPa
 
 # Load
-f = 10.0  # kN/m2 zatížení na střeše
+f = 10.0  # kN/m2 roof load
 
 # Initial parameters
-a_c = 10      # height of the column
-a_r = 10      # height of the rafter
-a_s = 1     # thickness of the slab
+a_c = max(0.1, 0.02 * (A*B)**0.5 )  # Sloupy: min. 0.1 m, ale proporční k výšce
+a_r = max(0.1, 0.1 * A)  # Krokve: min. 0.1 m, proporční k rozpětí
+a_s = max(0.04, 0.02 * B * (n+1))  # Desky: min. 0.04 m, proporční k ploše
 
-# Function to calculate the weight of the structure
+print(f"""
+Initial dimensions:
+- Column: {a_c:.2f} x {a_c:.2f} m
+- Rafter: {a_r:.2f} x {a_r / 3:.2f} m
+- Slab thickness: {a_s:.4f} m
+""")
+
+
 def objective(params):
+    """
+    Calculate the weight of the structure.
+    """
     a_c, a_r, a_s = params
     b_c = a_c  # square cross-section
     b_r = a_r / 3  # width of the rafter
@@ -50,8 +43,10 @@ def objective(params):
     obj = W * rho
     return obj
 
-# Function to calculate utilizations
 def calculate_utilizations(params):
+    """
+    Calculate the utilizations for the column, rafter, and slab.
+    """
     a_c, a_r, a_s = params
     
     b_c = a_c  # square cross-section
@@ -75,7 +70,7 @@ def calculate_utilizations(params):
     q = f + rho_g * a_s  # kN/m2
     g_rafter = rho_g * b_r  # kN/m
 
-    N_e = q * B_strip * A_strip + g_rafter * A_strip  # kN
+    N_e = q * B_strip * A_strip + g_rafter * A_strip + A_c*H*rho_g # kN
     M_e_r = (q + g_rafter) * B_strip * A ** 2 / 8.0  # kNm
 
     if n == 0:
@@ -89,8 +84,10 @@ def calculate_utilizations(params):
     
     return util_c, util_r, util_s
 
-# Function to calculate constraints
 def calculate_constraints(params):
+    """
+    Constraints to ensure utilizations do not exceed 1.0.
+    """
     util_c, util_r, util_s = calculate_utilizations(params)
     return [
         1.0 - util_c,  # Utilization of the column
@@ -104,38 +101,65 @@ def calculate_constraints(params):
 initial_params = [a_c*u_c, a_r*u_r, a_s*u_s]
 
 # Bounds for the parameters
-bounds = [(0.1, 10), (0.1, 10), (0.04, 10)]
+bounds = [(0.1, None), (0.1, None), (0.04, None)]
 
 # Define constraints for trust-constr method
 constraints = [{'type': 'ineq', 'fun': lambda x, i=i: calculate_constraints(x)[i]} for i in range(3)]
 
-# Optimization using scipy.optimize.minimize with trust-constr method
-result = minimize(objective, initial_params, method='trust-constr', bounds=bounds, constraints=constraints)
 
-# Extract optimized parameters
+options = {
+    'maxiter': 1000,  # Zvýšení počtu iterací
+    'gtol': 1e-6,     # Gradient tolerance
+    'xtol': 1e-6      # Parameter tolerance
+}
+
+# Čítač pro sledování iterací
+iteration_counter = 0
+
+def callback(xk, res=None):
+    global iteration_counter
+    iteration_counter += 1
+    # if iteration_counter % 100 == 0:  # Každá 100. iterace
+    a_c, a_r, a_s = xk
+    print(f"Iterace {iteration_counter}: a_c = {a_c:.4f}, a_r = {a_r:.4f}, a_s = {a_s:.4f}")
+
+# Definice nulového Hessianu
+def hessian_zero(x):
+    n = len(x)  # Počet parametrů
+    return np.zeros((n, n))  # Nulová matice n x n
+
+result = minimize(
+    objective,
+    initial_params,
+    method='trust-constr',
+    bounds=bounds,
+    constraints=constraints,
+    # hess=hessian_zero,  # Použití nulového Hessianu
+    # options=options,
+    # callback=callback
+)
+
+# if result.success:
 a_c_opt, a_r_opt, a_s_opt = result.x
-
-# Recalculate utilizations with optimized parameters
 util_c_opt, util_r_opt, util_s_opt = calculate_utilizations(result.x)
 
-# Output optimized parameters and utilizations
-print(f'Optimized column dimensions: {a_c_opt} x {a_c_opt}')
-print(f'Optimized rafter dimensions: {a_r_opt} x {a_r_opt / 3}')
-print(f'Optimized slab thickness: {a_s_opt}')
-print(f'Objective function: {result.fun:.2f} kg')
-print(f'Utilization of the column: {util_c_opt:.2f}')
-print(f'Utilization of the rafter: {util_r_opt:.2f}')
-print(f'Utilization of the slab: {util_s_opt:.2f}')
+print(f"""
+Optimized dimensions:
+- Column: {a_c_opt:.2f} x {a_c_opt:.2f} m
+- Rafter: {a_r_opt:.2f} x {a_r_opt / 3:.2f} m
+- Slab thickness: {a_s_opt:.4f} m
 
-print(f'Initial parameters: {initial_params}')
-# Check if constraints are satisfied
-if util_c_opt <= 1.0 and util_r_opt <= 1.0 and util_s_opt <= 1.0:
-    print("All constraints are satisfied.")
-else:
-    print("Constraints are not satisfied.")
-    if util_c_opt > 1.0:
-        print(f'Column utilization exceeds limit: {util_c_opt:.2f}')
-    if util_r_opt > 1.0:
-        print(f'Rafter utilization exceeds limit: {util_r_opt:.2f}')
-    if util_s_opt > 1.0:
-        print(f'Slab utilization exceeds limit: {util_s_opt:.2f}')
+Objective function: {result.fun:.2f} kg
+Utilizations:
+- Column: {util_c_opt:.2f}
+- Rafter: {util_r_opt:.2f}
+- Slab: {util_s_opt:.2f}
+""")
+if util_c_opt > 1.0:
+    print(f'Column utilization exceeds limit: {util_c_opt:.2f}')
+if util_r_opt > 1.0:
+    print(f'Rafter utilization exceeds limit: {util_r_opt:.2f}')
+if util_s_opt > 1.0:
+    print(f'Slab utilization exceeds limit: {util_s_opt:.2f}')
+# else:
+#     print("Optimization failed:", result.message)
