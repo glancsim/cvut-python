@@ -2,10 +2,11 @@ import numpy as np
 from scipy.optimize import minimize
 
 # Dimensions of the hall
-A = 2.0  # width of the hall
-B = 30.0  # length of the hall
+input = [18.82828282828283,178.0,67]
+A = input[0]  # width of the hall
+B = input[1]  # length of the hall
 H = 3.0  # height of the hall
-n = 0  # number of intermediate frames
+n = input[2]  # number of intermediate frames
 
 # Material properties
 E = 200.0 * 10 ** 6  # Pa
@@ -24,12 +25,12 @@ a_c = max(0.1, 0.02 * (A*B)**0.5 )  # Sloupy: min. 0.1 m, ale proporční k vý�
 a_r = max(0.1, 0.1 * A)  # Krokve: min. 0.1 m, proporční k rozpětí
 a_s = max(0.04, 0.02 * B * (n+1))  # Desky: min. 0.04 m, proporční k ploše
 
-print(f"""
-Initial dimensions:
-- Column: {a_c:.2f} x {a_c:.2f} m
-- Rafter: {a_r:.2f} x {a_r / 3:.2f} m
-- Slab thickness: {a_s:.4f} m
-""")
+# print(f"""
+# Initial dimensions:
+# - Column: {a_c:.2f} x {a_c:.2f} m
+# - Rafter: {a_r:.2f} x {a_r / 3:.2f} m
+# - Slab thickness: {a_s:.4f} m
+# """)
 
 
 def objective(params):
@@ -143,18 +144,18 @@ result = minimize(
 a_c_opt, a_r_opt, a_s_opt = result.x
 util_c_opt, util_r_opt, util_s_opt = calculate_utilizations(result.x)
 
-print(f"""
-Optimized dimensions:
-- Column: {a_c_opt:.2f} x {a_c_opt:.2f} m
-- Rafter: {a_r_opt:.2f} x {a_r_opt / 3:.2f} m
-- Slab thickness: {a_s_opt:.4f} m
+# print(f"""
+# Optimized dimensions:
+# - Column: {a_c_opt:.2f} x {a_c_opt:.2f} m
+# - Rafter: {a_r_opt:.2f} x {a_r_opt / 3:.2f} m
+# - Slab thickness: {a_s_opt:.4f} m
 
-Objective function: {result.fun:.2f} kg
-Utilizations:
-- Column: {util_c_opt:.2f}
-- Rafter: {util_r_opt:.2f}
-- Slab: {util_s_opt:.2f}
-""")
+# Objective function: {result.fun:.2f} kg
+# Utilizations:
+# - Column: {util_c_opt:.2f}
+# - Rafter: {util_r_opt:.2f}
+# - Slab: {util_s_opt:.2f}
+# """)
 if util_c_opt > 1.0:
     print(f'Column utilization exceeds limit: {util_c_opt:.2f}')
 if util_r_opt > 1.0:
