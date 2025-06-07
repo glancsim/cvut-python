@@ -258,9 +258,9 @@ class FrameAnalysis:
             
             # Výsledné vnitřní síly [N1, V1, M1, N2, V2, M2]
             self.internal_forces[element['id']] = {
-                'N_start': forces_local[0],   # Normálová síla na začátku
-                'V_start': forces_local[1],   # Posouvající síla na začátku  
-                'M_start': forces_local[2],   # Moment na začátku
+                'N_start': -forces_local[0],   # Normálová síla na začátku
+                'V_start': -forces_local[1],   # Posouvající síla na začátku  
+                'M_start': -forces_local[2],   # Moment na začátku
                 'N_end': forces_local[3],     # Normálová síla na konci
                 'V_end': forces_local[4],     # Posouvající síla na konci
                 'M_end': forces_local[5]      # Moment na konci

@@ -4,8 +4,6 @@ import matplotlib.patches as patches
 from matplotlib.patches import Polygon
 import math
 
-plt.close('all')
-
 class FramePostProcessor:
     def __init__(self, analysis):
         """
