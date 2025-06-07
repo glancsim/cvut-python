@@ -1,6 +1,7 @@
 
 # tohle je potřeba si naimportovat, pandas pro čtení dat, sklearn obsahuje spoustu užitečných funkcí pro ML, tensorflow se hodí k natrénování modelu
 import pandas as pd
+import joblib
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 import tensorflow as tf
@@ -13,8 +14,8 @@ sheet_name = 'optimization_results'
 data = pd.read_excel(file_path, sheet_name=sheet_name)  # tímto se data načtou
 
 # Příprava vstupů a výstupů
-X = data[['A', 'B']].values  # Vstupy
-y = data[['n', 'a_c', 'a_r', 'a_s']].values  # Výstupy
+X = data[['A', 'B','n']].values  # Vstupy
+y = data[['a_c', 'a_r', 'a_s']].values  # Výstupy
 
 
 # Rozdělení na trénovací a testovací sadu
@@ -57,3 +58,11 @@ predictions = scaler_y.inverse_transform(predictions_scaled)
 for i in range(5):
     print(f'Vstupy: {X_test[i]}, Skutečné výstupy: {y_test[i]}, Předpověď: {predictions[i]}')
 
+# Uložení modelu
+model.save('optModel_v2.keras')
+
+# Uložení škálovačů
+joblib.dump(scaler_X, 'scaler_X_v2.pkl')
+joblib.dump(scaler_y, 'scaler_y_v2.pkl')
+
+print("Model a škálování uloženy.")
