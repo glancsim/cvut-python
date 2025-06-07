@@ -35,7 +35,7 @@ class FramePostProcessor:
         y_min, y_max = min(y_coords), max(y_coords)
         
         # Přidáme nějaký okraj
-        margin = max(x_max - x_min, y_max - y_min) * 0.2
+        margin = max(x_max - x_min, y_max - y_min) * 1
         
         return x_min - margin, x_max + margin, y_min - margin, y_max + margin
     
@@ -46,13 +46,13 @@ class FramePostProcessor:
             
         # Základní čára
         line_y = y
-        ax.plot([x - size/2, x + size/2], [line_y, line_y], 'k-', linewidth=3)
+        ax.plot([x - size/2, x + size/2], [line_y, line_y], color=(0.5, 0.5, 0.5, 0.8), linewidth=3)
         
         # Šikmé šrafování
         num_lines = 5
         for i in range(num_lines):
             x_start = x - size/2 + i * size/(num_lines-1)
-            ax.plot([x_start, x_start - size/4], [line_y, line_y - size/3], 'k-', linewidth=1)
+            ax.plot([x_start, x_start - size/4], [line_y, line_y - size/3], color=(0.5, 0.5, 0.5, 0.8), linewidth=1)
     
     def _draw_pinned_support(self, x, y, ax, size=None):
         """Nakreslí pevný kloub - trojúhelník"""
@@ -67,8 +67,8 @@ class FramePostProcessor:
             [x, y]
         ])
         
-        ax.plot(triangle[:, 0], triangle[:, 1], 'k-', linewidth=2)
-        ax.fill(triangle[:-1, 0], triangle[:-1, 1], color='white', edgecolor='black')
+        ax.plot(triangle[:, 0], triangle[:, 1], color=(0.5, 0.5, 0.5, 0.8), linewidth=2)
+        ax.fill(triangle[:-1, 0], triangle[:-1, 1], color='white', edgecolor=(0.5, 0.5, 0.5, 0.5))
     
     def _draw_roller_support(self, x, y, ax, constraint_dir, size=None):
         """Nakreslí posuvný kloub - trojúhelník s kolečky"""
@@ -83,17 +83,17 @@ class FramePostProcessor:
         if constraint_dir == 'uy':  # svislý posun blokován
             # Kolečka pod trojúhelníkem
             circle1 = plt.Circle((x - size/4, y - size/2 - circle_radius), circle_radius, 
-                               color='white', ec='black', linewidth=1)
+                               color='white', ec=(0.5, 0.5, 0.5, 0.5), linewidth=1)
             circle2 = plt.Circle((x + size/4, y - size/2 - circle_radius), circle_radius, 
-                               color='white', ec='black', linewidth=1)
+                               color='white', ec=(0.5, 0.5, 0.5, 0.5), linewidth=1)
             ax.add_patch(circle1)
             ax.add_patch(circle2)
         elif constraint_dir == 'ux':  # vodorovný posun blokován
             # Kolečka vedle trojúhelníku
             circle1 = plt.Circle((x - size/2 - circle_radius, y - size/4), circle_radius, 
-                               color='white', ec='black', linewidth=1)
+                               color='white', ec=(0.5, 0.5, 0.5, 0.5), linewidth=1)
             circle2 = plt.Circle((x + size/2 + circle_radius, y - size/4), circle_radius, 
-                               color='white', ec='black', linewidth=1)
+                               color='white', ec=(0.5, 0.5, 0.5, 0.5), linewidth=1)
             ax.add_patch(circle1)
             ax.add_patch(circle2)
     
@@ -256,7 +256,7 @@ class FramePostProcessor:
         
         # Podpory
         if self.supports:
-            handles.append(plt.Line2D([0], [0], color='black', linewidth=2))
+            handles.append(plt.Line2D([0], [0], color=(0.5, 0.5, 0.5, 0.5), linewidth=2))
             labels.append('Podpory')
         
         # Zatížení
@@ -398,38 +398,183 @@ class FramePostProcessor:
         plt.show()
         return fig, ax
 
-
-# Příklad použití
-if __name__ == "__main__":
-    # Import původní analýzy
-    from frame_analysis import FrameAnalysis
+    def plot_reactions(self, save_path=None):
+        """Vykreslí reakce v podporách"""
+        if self.reactions is None:
+            print("Chyba: Nejsou dostupné výsledky reakcí!")
+            return
+            
+        fig, ax = plt.subplots(figsize=(10, 8))
+        
+        # Nastavení os
+        x_min, x_max, y_min, y_max = self._get_structure_bounds()
+        ax.set_xlim(x_min, x_max)
+        ax.set_ylim(y_min, y_max)
+        ax.set_aspect('equal')
+        ax.grid(True, alpha=0.3)
+        
+        # Vykreslení konstrukce (tenké šedé čáry)
+        for element in self.elements:
+            start_pos = self.nodes[element['start']]
+            end_pos = self.nodes[element['end']]
+            
+            ax.plot([start_pos[0], end_pos[0]], [start_pos[1], end_pos[1]], 
+                   'gray', linewidth=2, alpha=0.5)
+        
+        # Vykreslení uzlů
+        for node_id, pos in self.nodes.items():
+            circle = plt.Circle(pos, self.node_size, color='gray', alpha=0.5, zorder=3)
+            ax.add_patch(circle)
+            ax.text(pos[0], pos[1] + 0.2, f'{node_id}', 
+                   ha='center', va='bottom', fontsize=10, fontweight='bold', color='gray')
+        
+        # Vykreslení podpor
+        for node_id in self.supports.keys():
+            self._draw_support_symbol(node_id, ax)
+        
+        # Najdeme maximální reakci pro škálování šipek
+        max_reaction = 0
+        for node_id, reactions in self.reactions.items():
+            max_reaction = max(max_reaction, abs(reactions[0]), abs(reactions[1]), abs(reactions[2]))
+        
+        if max_reaction == 0:
+            print("Žádné nenulové reakce k zobrazení!")
+            return
+        
+        # Škála pro reakce
+        reaction_scale = 0.001  # můžeme přizpůsobit
+        
+        # Vykreslení reakcí
+        for node_id, reactions in self.reactions.items():
+            if node_id not in self.supports:
+                continue
+                
+            x, y = self.nodes[node_id]
+            Rx, Ry, Mrz = reactions
+            
+            # Reakce Rx (vodorovná síla)
+            if abs(Rx) > 1e-6:
+                arrow_length = abs(Rx) * reaction_scale
+                if Rx > 0:
+                    # Kladná reakce směrem doprava
+                    ax.arrow(x, y, arrow_length, 0, 
+                            head_width=arrow_length/8, head_length=arrow_length/6, 
+                            fc='blue', ec='blue', linewidth=2)
+                    ax.text(x + arrow_length/2, y - 0.2, f'Rx={Rx:.0f}N', 
+                           ha='center', va='top', fontsize=9, color='blue', fontweight='bold')
+                else:
+                    # Záporná reakce směrem doleva
+                    ax.arrow(x, y, -arrow_length, 0, 
+                            head_width=arrow_length/8, head_length=arrow_length/6, 
+                            fc='blue', ec='blue', linewidth=2)
+                    ax.text(x - arrow_length/2, y - 0.2, f'Rx={Rx:.0f}N', 
+                           ha='center', va='top', fontsize=9, color='blue', fontweight='bold')
+            
+            # Reakce Ry (svislá síla)
+            if abs(Ry) > 1e-6:
+                arrow_length = abs(Ry) * reaction_scale
+                if Ry > 0:
+                    # Kladná reakce směrem nahoru
+                    ax.arrow(x, y, 0, arrow_length, 
+                            head_width=arrow_length/8, head_length=arrow_length/6, 
+                            fc='blue', ec='blue', linewidth=2)
+                    ax.text(x + 0.2, y + arrow_length/2, f'Ry={Ry:.0f}N', 
+                           ha='left', va='center', fontsize=9, color='blue', fontweight='bold')
+                else:
+                    # Záporná reakce směrem dolů
+                    ax.arrow(x, y, 0, -arrow_length, 
+                            head_width=arrow_length/8, head_length=arrow_length/6, 
+                            fc='blue', ec='blue', linewidth=2)
+                    ax.text(x + 0.2, y - arrow_length/2, f'Ry={Ry:.0f}N', 
+                           ha='left', va='center', fontsize=9, color='blue', fontweight='bold')
+            
+            # Reakce momentu Mrz
+            if abs(Mrz) > 1e-6:
+                radius = 0.25
+                # Směr momentu: kladný = proti směru hodinových ručiček
+                if Mrz > 0:
+                    # Kladný moment - proti směru hodin
+                    theta1, theta2 = 2, 2*np.pi - 1
+                    arrow_start_angle = theta2
+                else:
+                    # Záporný moment - po směru hodin  
+                    theta1, theta2 = 1, 2*np.pi - 2
+                    arrow_start_angle = theta1
+                    
+                # Kruhový oblouk
+                theta = np.linspace(theta1, theta2, 50)
+                arc_x = x + radius * np.cos(theta)
+                arc_y = y + radius * np.sin(theta)
+                ax.plot(arc_x, arc_y, 'blue', linewidth=3)
+                
+                # Šipka na konci oblouku
+                arrow_x = x + radius * np.cos(arrow_start_angle)
+                arrow_y = y + radius * np.sin(arrow_start_angle)
+                
+                if Mrz > 0:
+                    # Směr šipky pro kladný moment
+                    dx = -radius * np.sin(arrow_start_angle) * 0.4
+                    dy = radius * np.cos(arrow_start_angle) * 0.4
+                else:
+                    # Směr šipky pro záporný moment
+                    dx = radius * np.sin(arrow_start_angle) * 0.4
+                    dy = -radius * np.cos(arrow_start_angle) * 0.4
+                    
+                ax.arrow(arrow_x - dx, arrow_y - dy, dx, dy,
+                        head_width=radius/3, head_length=radius/4, fc='blue', ec='blue')
+                
+                # Popisek
+                ax.text(x + 0.4, y + 0.3, f'Mrz={Mrz:.0f}Nm', 
+                       ha='left', va='center', fontsize=9, color='blue', fontweight='bold')
+        
+        # Popisky a titul
+        ax.set_xlabel('x [m]')
+        ax.set_ylabel('y [m]')
+        ax.set_title('Reakce v podporách', fontsize=14, fontweight='bold')
+        
+        # Legenda
+        handles = []
+        labels = []
+        
+        # Konstrukce
+        handles.append(plt.Line2D([0], [0], color='gray', linewidth=2, alpha=0.5))
+        labels.append('Konstrukce')
+        
+        # Podpory
+        handles.append(plt.Line2D([0], [0], color=(0.5, 0.5, 0.5, 0.5), linewidth=2))
+        labels.append('Podpory')
+        
+        # Reakce
+        handles.append(plt.Line2D([0], [0], color='blue', linewidth=3))
+        labels.append('Reakce')
+        
+        ax.legend(handles, labels, loc='upper right')
+        
+        # Informace o maximálních reakcích
+        max_Rx = max(abs(r[0]) for r in self.reactions.values() if abs(r[0]) > 1e-6) if any(abs(r[0]) > 1e-6 for r in self.reactions.values()) else 0
+        max_Ry = max(abs(r[1]) for r in self.reactions.values() if abs(r[1]) > 1e-6) if any(abs(r[1]) > 1e-6 for r in self.reactions.values()) else 0
+        max_Mrz = max(abs(r[2]) for r in self.reactions.values() if abs(r[2]) > 1e-6) if any(abs(r[2]) > 1e-6 for r in self.reactions.values()) else 0
+        
+        info_parts = []
+        if max_Rx > 0:
+            info_parts.append(f"Max |Rx| = {max_Rx:.0f} N")
+        if max_Ry > 0:
+            info_parts.append(f"Max |Ry| = {max_Ry:.0f} N")
+        if max_Mrz > 0:
+            info_parts.append(f"Max |Mrz| = {max_Mrz:.0f} Nm")
+        
+        if info_parts:
+            info_text = "Maximální reakce:\n" + "\n".join(info_parts)
+            ax.text(0.02, 0.98, info_text, transform=ax.transAxes, 
+                   verticalalignment='top', fontsize=9,
+                   bbox=dict(boxstyle="round,pad=0.5", facecolor="lightblue", alpha=0.8))
+        
+        plt.tight_layout()
+        
+        if save_path:
+            plt.savefig(save_path, dpi=300, bbox_inches='tight')
+            print(f"Reakce uloženy: {save_path}")
+        
+        plt.show()
+        return fig, ax
     
-    # Testovací data
-    nodes = {
-        1: [0, 0],
-        2: [5, 0],
-        3: [5, 3],
-    }
-
-    elements = [
-        {'id': 1, 'start': 1, 'end': 2, 'E': 210e9, 'A': 0.01, 'I': 1e-6},
-        {'id': 2, 'start': 2, 'end': 3, 'E': 210e9, 'A': 0.01, 'I': 1e-6},
-    ]
-
-    supports = {
-        1: ['ux', 'uy', 'rz'],  # pevná podpora
-        2: ['uy'],              # posuvná podpora
-    }
-
-    loads = [
-        {'node': 3, 'Fx': 0, 'Fy': -1000, 'Mz': 0},
-    ]
-    
-    # Analýza
-    analysis = FrameAnalysis(nodes, elements, supports, loads)
-    analysis.analyze()
-    
-    # Postprocessing
-    postprocessor = FramePostProcessor(analysis)
-    postprocessor.plot_original_structure()
-    postprocessor.plot_deformed_structure()
