@@ -29,7 +29,7 @@ loads = [
 # Vytvoření mesh generátoru
 mesh_gen = ElementMeshGenerator(
     max_element_length=1.0,  # Max 1m na element
-    min_elements_per_member=3,  # Min 3 elementy na prut
+    min_elements_per_member=30,  # Min 3 elementy na prut
     preserve_intermediate_nodes=True
 )
 
@@ -42,9 +42,9 @@ analysis.analyze()
 # Postprocessing
 postprocessingCnd = True
 if postprocessingCnd == True:
-    postprocessor = FramePostProcessor(analysis)
-    postprocessor.plot_original_structure()
-    postprocessor.plot_reactions()
+    # postprocessor = FramePostProcessor(analysis)
+    # postprocessor.plot_original_structure()
+    # postprocessor.plot_reactions()
 
     internalForces = FrameInternalForcesPostprocessor(analysis)
     fig_mpl, ax_mpl = internalForces.create_matplotlib_toggle()

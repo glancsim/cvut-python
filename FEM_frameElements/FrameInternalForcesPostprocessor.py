@@ -159,11 +159,11 @@ class FrameInternalForcesPostprocessor:
                         color=color, linewidth=3, alpha=0.8)
                     
                     # Hodnota síly
-                    ax.text(end_x + perp_x * 0.1, end_y + perp_y * 0.1, f'{force_start:.0f}', 
-                        ha='center', va='center', fontsize=9, color=color, 
-                        fontweight='bold',
-                        bbox=dict(boxstyle="round,pad=0.2", facecolor="white", 
-                                edgecolor=color, alpha=0.9))
+                    # ax.text(end_x + perp_x * 0.2 + dx/4, end_y + perp_y * 0.2 + dy/4, f'{force_start:.0f}', 
+                    #     ha='center', va='center', fontsize=7, color=color, 
+                    #     fontweight='bold',
+                    #     bbox=dict(boxstyle="round,pad=0.2", facecolor="white", 
+                    #             edgecolor=color, alpha=0.9))
                 else:
                     ordinate_length = force_start * ordinate_scale
                     end_x = start_pos[0] + perp_x * ordinate_length
@@ -173,11 +173,11 @@ class FrameInternalForcesPostprocessor:
                         color=color, linewidth=3, alpha=0.8)
                     
                     # Hodnota síly
-                    ax.text(end_x + perp_x * 0.1, end_y + perp_y * 0.1, f'{force_start:.0f}', 
-                        ha='center', va='center', fontsize=9, color=color, 
-                        fontweight='bold',
-                        bbox=dict(boxstyle="round,pad=0.2", facecolor="white", 
-                                edgecolor=color, alpha=0.9))
+                    # ax.text(end_x + perp_x * 0.2 + dx/4, end_y + perp_y * 0.2  + dy/4, f'{force_start:.0f}', 
+                    #     ha='center', va='center', fontsize=7, color=color, 
+                    #     fontweight='bold',
+                    #     bbox=dict(boxstyle="round,pad=0.2", facecolor="white", 
+                    #             edgecolor=color, alpha=0.9))
             
             # Pořadnice na konci
             if abs(force_end) > 1e-6:
@@ -190,11 +190,11 @@ class FrameInternalForcesPostprocessor:
                         color=color, linewidth=3, alpha=0.8)
                     
                     # Hodnota síly
-                    ax.text(end_x + perp_x * 0.1, end_y + perp_y * 0.1, f'{force_end:.0f}', 
-                        ha='center', va='center', fontsize=9, color=color, 
-                        fontweight='bold',
-                        bbox=dict(boxstyle="round,pad=0.2", facecolor="white", 
-                                edgecolor=color, alpha=0.9))
+                    # ax.text(end_x + perp_x * 0.2 - dx/4, end_y + perp_y * 0.2 - dy/4, f'{force_end:.0f}', 
+                    #     ha='center', va='center', fontsize=7, color=color, 
+                    #     fontweight='bold',
+                    #     bbox=dict(boxstyle="round,pad=0.2", facecolor="white", 
+                    #             edgecolor=color, alpha=0.9))
                 else:
                     ordinate_length = force_end * ordinate_scale
                     end_x = end_pos[0] + perp_x * ordinate_length
@@ -204,11 +204,11 @@ class FrameInternalForcesPostprocessor:
                         color=color, linewidth=3, alpha=0.8)
                     
                     # Hodnota síly
-                    ax.text(end_x + perp_x * 0.1, end_y + perp_y * 0.1, f'{force_end:.0f}', 
-                        ha='center', va='center', fontsize=9, color=color, 
-                        fontweight='bold',
-                        bbox=dict(boxstyle="round,pad=0.2", facecolor="white", 
-                                edgecolor=color, alpha=0.9))
+                    # ax.text(end_x + perp_x * 0.2 - dx/4, end_y + perp_y * 0.2 - dy/4, f'{force_end:.0f}', 
+                    #     ha='center', va='center', fontsize=7, color=color, 
+                    #     fontweight='bold',
+                    #     bbox=dict(boxstyle="round,pad=0.2", facecolor="white", 
+                    #             edgecolor=color, alpha=0.9))
 
     def _draw_basic_structure(self, ax):
         """Nakreslí základní konstrukci (vždy zobrazeno)"""
@@ -227,12 +227,12 @@ class FrameInternalForcesPostprocessor:
             ax.plot([start_pos[0], end_pos[0]], [start_pos[1], end_pos[1]], 
                    color=(0.5, 0.5, 0.5, 0.8), linewidth=3, alpha=0.8)
             
-            # Číslo prvku
-            mid_x = (start_pos[0] + end_pos[0]) / 2
-            mid_y = (start_pos[1] + end_pos[1]) / 2
-            ax.text(mid_x, mid_y, f'E{element["id"]}', 
-                   ha='center', va='center', fontsize=9, 
-                   bbox=dict(boxstyle="round,pad=0.3", facecolor="lightyellow", alpha=0.8))
+            # # Číslo prvku
+            # mid_x = (start_pos[0] + end_pos[0]) / 2
+            # mid_y = (start_pos[1] + end_pos[1]) / 2
+            # ax.text(mid_x, mid_y, f'E{element["id"]}', 
+            #        ha='center', va='center', fontsize=9, 
+            #        bbox=dict(boxstyle="round,pad=0.3", facecolor="lightyellow", alpha=0.8))
         
         # Podpory
         for node_id in self.supports.keys():
