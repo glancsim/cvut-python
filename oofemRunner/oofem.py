@@ -178,7 +178,7 @@ with open('test.in', 'w', encoding='utf-8') as file:
     for index, loadZ in enumerate(loadsZ):
         stId = stId + 1
         # Formátování řetězce
-        load_str = f'Set {stId} nodes 1 {loadY[0]}'
+        load_str = f'Set {stId} nodes 1 {loadZ[0]}'
         # Zápis textu do souboru
         file.write(load_str + '\n')
     for index, kinX in enumerate(kinematicX):

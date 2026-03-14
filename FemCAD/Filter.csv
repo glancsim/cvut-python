@@ -1,0 +1,1088 @@
+﻿Filter
+
+
+
+
+
+
+
+{'materialName':'Aluminium','coverWidth_mm':{'Min': 1000, 'Max': 1000},'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Aluminium','coverWidth_mm':{'Min': 1000, 'Max': 1000},'nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'materialName':'Steel','coverWidth_mm':{'Min': 1035, 'Max': 1035},'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Steel','coverWidth_mm':{'Min': 1035, 'Max': 1035},'nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'materialName':'Steel','coverWidth_mm':{'Min': 1090, 'Max': 1090},'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Steel','coverWidth_mm':{'Min': 1090, 'Max': 1090},'nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+
+
+{'materialName':'Steel','coverWidth_mm':{'Min': 1064, 'Max': 1064},'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+
+
+{'materialName':'Aluminium','coverWidth_mm':{'Min': 1064, 'Max': 1064},'nominalThickness_mm':{'Min': 1, 'Max': 1}}
+
+
+
+{'materialName':'Steel','coverWidth_mm':{'Min': 457, 'Max': 457},'nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+
+
+{'materialName':'Aluminium','coverWidth_mm':{'Min': 457, 'Max': 457},'nominalThickness_mm':{'Min': 0.9, 'Max': 0.9}}
+
+{'materialName':'Clay'}
+{'materialName':'Concrete'}
+{'materialName':'Slate'}
+
+
+
+{'materialName':'Aluminium','coverWidth_mm':{'Min': 1100, 'Max': 1100},'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+
+{'materialName':'Aluminium','coverWidth_mm':{'Min': 1060, 'Max': 1060},'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+
+
+{'panelThickness_mm':{'Min': 3, 'Max': 3}}
+{'panelThickness_mm':{'Min': 3.5,'Max': 3.5}}
+{'panelThickness_mm':{'Min': 4, 'Max': 4}}
+
+
+
+{'coverLength_mm':{'Min': 330, 'Max': 330}}
+{'coverLength_mm':{'Min': 630, 'Max': 630}}
+
+
+{'coverLength_mm':{'Min': 250, 'Max': 250}}
+{'coverLength_mm':{'Min': 500, 'Max': 500}}
+
+
+
+{'materialName':'1','panelThickness_mm':{'Min': 8, 'Max': 8 }}
+{'materialName':'1','panelThickness_mm':{'Min': 10, 'Max': 10}}
+{'materialName':'1','panelThickness_mm':{'Min': 15, 'Max': 15}}
+{'materialName':'1','panelThickness_mm':{'Min': 18, 'Max': 18}}
+{'materialName':'1','panelThickness_mm':{'Min': 25, 'Max': 25}}
+
+
+{'materialName':'2','panelThickness_mm':{'Min': 8, 'Max': 8 }}
+{'materialName':'2','panelThickness_mm':{'Min': 10, 'Max': 10}}
+{'materialName':'2','panelThickness_mm':{'Min': 15, 'Max': 15}}
+{'materialName':'2','panelThickness_mm':{'Min': 18, 'Max': 18}}
+{'materialName':'2','panelThickness_mm':{'Min': 25, 'Max': 25}}
+
+
+{'materialName':'3','panelThickness_mm':{'Min': 8, 'Max': 8 }}
+{'materialName':'3','panelThickness_mm':{'Min': 10, 'Max': 10}}
+{'materialName':'3','panelThickness_mm':{'Min': 15, 'Max': 15}}
+{'materialName':'3','panelThickness_mm':{'Min': 18, 'Max': 18}}
+{'materialName':'3','panelThickness_mm':{'Min': 25, 'Max': 25}}
+
+
+{'materialName':'4','panelThickness_mm':{'Min': 8, 'Max': 8 }}
+{'materialName':'4','panelThickness_mm':{'Min': 10, 'Max': 10}}
+{'materialName':'4','panelThickness_mm':{'Min': 15, 'Max': 15}}
+{'materialName':'4','panelThickness_mm':{'Min': 18, 'Max': 18}}
+{'materialName':'4','panelThickness_mm':{'Min': 25, 'Max': 25}}
+
+
+
+{'insulationThickness_mm':{'Min': 25, 'Max': 25},  'panelOuterShape':['flat']}
+{'insulationThickness_mm':{'Min': 25, 'Max':25}, 'panelOuterShape':['euro']}
+{'insulationThickness_mm':{'Min':25, 'Max': 25}, 'panelOuterShape':['micro']}
+{'insulationThickness_mm':{'Min': 25, 'Max': 25}, 'panelOuterShape':['ribs3']}
+{'insulationThickness_mm':{'Min': 25, 'Max': 25}, 'panelOuterShape':['kingSeam']}
+{'insulationThickness_mm':{'Min': 25, 'Max': 25}, 'panelOuterShape':['wave']}
+
+{'insulationThickness_mm':{'Min': 40, 'Max': 40},  'panelOuterShape':['flat']}
+{'insulationThickness_mm':{'Min': 40, 'Max':40}, 'panelOuterShape':['euro']}
+{'insulationThickness_mm':{'Min':40, 'Max': 40}, 'panelOuterShape':['micro']}
+{'insulationThickness_mm':{'Min': 40, 'Max': 40}, 'panelOuterShape':['ribs3']}
+{'insulationThickness_mm':{'Min': 40, 'Max': 40}, 'panelOuterShape':['kingSeam']}
+{'insulationThickness_mm':{'Min': 40, 'Max': 40}, 'panelOuterShape':['wave']}
+
+{'insulationThickness_mm':{'Min': 60, 'Max': 60},  'panelOuterShape':['flat']}
+{'insulationThickness_mm':{'Min': 60, 'Max':60}, 'panelOuterShape':['euro']}
+{'insulationThickness_mm':{'Min':60, 'Max': 60}, 'panelOuterShape':['micro']}
+{'insulationThickness_mm':{'Min': 60, 'Max': 60}, 'panelOuterShape':['ribs3']}
+{'insulationThickness_mm':{'Min': 60, 'Max': 60}, 'panelOuterShape':['kingSeam']}
+{'insulationThickness_mm':{'Min': 60, 'Max': 60}, 'panelOuterShape':['wave']}
+
+{'insulationThickness_mm':{'Min': 80, 'Max': 80},  'panelOuterShape':['flat']}
+{'insulationThickness_mm':{'Min': 80, 'Max':80}, 'panelOuterShape':['euro']}
+{'insulationThickness_mm':{'Min':80, 'Max': 80}, 'panelOuterShape':['micro']}
+{'insulationThickness_mm':{'Min': 80, 'Max': 80}, 'panelOuterShape':['ribs3']}
+{'insulationThickness_mm':{'Min': 80, 'Max': 80}, 'panelOuterShape':['kingSeam']}
+{'insulationThickness_mm':{'Min': 80, 'Max': 80}, 'panelOuterShape':['wave']}
+
+{'insulationThickness_mm':{'Min': 100, 'Max': 100},  'panelOuterShape':['flat']}
+{'insulationThickness_mm':{'Min': 100, 'Max':100}, 'panelOuterShape':['euro']}
+{'insulationThickness_mm':{'Min':100, 'Max': 100}, 'panelOuterShape':['micro']}
+{'insulationThickness_mm':{'Min': 100, 'Max': 100}, 'panelOuterShape':['ribs3']}
+{'insulationThickness_mm':{'Min': 100, 'Max': 100}, 'panelOuterShape':['kingSeam']}
+{'insulationThickness_mm':{'Min': 100, 'Max': 100}, 'panelOuterShape':['wave']}
+
+{'insulationThickness_mm':{'Min': 120, 'Max': 120},  'panelOuterShape':['flat']}
+{'insulationThickness_mm':{'Min': 120, 'Max':120}, 'panelOuterShape':['euro']}
+{'insulationThickness_mm':{'Min':120, 'Max': 120}, 'panelOuterShape':['micro']}
+{'insulationThickness_mm':{'Min': 120, 'Max': 120}, 'panelOuterShape':['ribs3']}
+{'insulationThickness_mm':{'Min': 120, 'Max': 120}, 'panelOuterShape':['kingSeam']}
+{'insulationThickness_mm':{'Min': 120, 'Max': 120}, 'panelOuterShape':['wave']}
+
+{'insulationThickness_mm':{'Min': 160, 'Max': 160},  'panelOuterShape':['flat']}
+{'insulationThickness_mm':{'Min': 160, 'Max':160}, 'panelOuterShape':['euro']}
+{'insulationThickness_mm':{'Min':160, 'Max': 160}, 'panelOuterShape':['micro']}
+{'insulationThickness_mm':{'Min': 160, 'Max': 160}, 'panelOuterShape':['ribs3']}
+{'insulationThickness_mm':{'Min': 160, 'Max': 160}, 'panelOuterShape':['kingSeam']}
+{'insulationThickness_mm':{'Min': 160, 'Max': 160}, 'panelOuterShape':['wave']}
+
+{'insulationThickness_mm':{'Min': 200, 'Max': 200},  'panelOuterShape':['flat']}
+{'insulationThickness_mm':{'Min': 200, 'Max':200}, 'panelOuterShape':['euro']}
+{'insulationThickness_mm':{'Min':200, 'Max': 200}, 'panelOuterShape':['micro']}
+{'insulationThickness_mm':{'Min': 200, 'Max': 200}, 'panelOuterShape':['ribs3']}
+{'insulationThickness_mm':{'Min': 200, 'Max': 200}, 'panelOuterShape':['kingSeam']}
+{'insulationThickness_mm':{'Min': 200, 'Max': 200}, 'panelOuterShape':['wave']}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{'materialName':'SSAB Premium Matt'}
+{'materialName':'SSAB Crown Gloss'}
+{'materialName':'AM Ultra Matt'}
+{'materialName':'AM Regular Gloss'}
+{'materialName':'Hydro Norsko Hliník'}
+{'materialName':'Steel 0.5 mm'}
+{'materialName':'Steel 0.7 mm'}
+{'materialName':'Steel 0.75 mm'}
+{'materialName':'Aluminium 0.6 mm'}
+{'coatingName':'Polyester'}
+{'coatingName':'PolyMax MatGranit'}
+{'coatingName':'GreenCoat Pro BT (matt)'}
+{'coatingName':'GreenCoat Pural BT (matt)'}
+{'coatingName':'Colorcoat HPS200 Ultra® by Tata Steel'}
+{'coatingName':'Alu-zink'}
+{'coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4}}
+{'coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'PolyMax MatGranit','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'PolyMax MatGranit','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'GreenCoat Pro BT (matt)','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'GreenCoat Pro BT (matt)','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'GreenCoat Pural BT (matt)','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'GreenCoat Pural BT (matt)','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Alu-zink','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Alu-zink','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Alu-zink','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+{'coatingName':'Printech'}
+{'coatingName':'Rough Matt Polyester'}
+{'coatingName':'GreenCoat Pural BT'}
+{'coatingName':'GreenCoat MattPural BT'}
+{'coatingName':'Zinc'}
+{'coatingName':'GreenCoat Hiarc (PVDF)'}
+{'coatingName':'Polyester'}
+{'coatingName':'Al-Zn'}
+{'coatingName':'GreenCoat Pural BT','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'GreenCoat Pural BT','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'GreenCoat MattPural BT','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'GreenCoat MattPural BT','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Zinc','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Zinc','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'GreenCoat Hiarc (PVDF)','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'GreenCoat Hiarc (PVDF)','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Polyester','nominalThickness_mm':{'Min': 0.45, 'Max': 0.45}}
+{'coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Al-Zn','nominalThickness_mm':{'Min': 0.45, 'Max': 0.45}}
+{'coatingName':'Al-Zn','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Al-Zn','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Al-Zn','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'Mattapural BT','partName':'VM 20-K'}
+{'coatingName':'Polyesteri','partName':'VM 20-K'}
+{'coatingName':'RM Polyesteri','partName':'VM 20-K'}
+{'coatingName':'Polyester (RAL) 25 µm'}
+{'coatingName':'Polyester (RAL) 35 µm'}
+{'coatingName':'Galva'}
+{'coatingName':'X-Matt GreenCoat Crown BT','sheetingAplication':'Roof'}
+{'coatingName':'Poliester Połysk','sheetingAplication':'Roof'}
+{'coatingName':'Ultramat','sheetingAplication':'Roof'}
+{'coatingName':'Alucynk','sheetingAplication':'Roof'}
+{'coatingName':'Ocynk','sheetingAplication':'Roof'}
+{'coatingName':'S-PURE','sheetingAplication':'Roof'}
+{'coatingName':'Safe-Matt','sheetingAplication':'Roof'}
+
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 846, 'Max': 846},'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 846, 'Max': 846},'nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 846, 'Max': 846},'nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 846, 'Max': 846},'nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 846, 'Max': 846},'nominalThickness_mm':{'Min': 1, 'Max': 1}}
+
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 1034, 'Max': 1034},'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 1034, 'Max': 1034},'nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 1034, 'Max': 1034},'nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 1034, 'Max': 1034},'nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 1034, 'Max': 1034},'nominalThickness_mm':{'Min': 1, 'Max': 1}}
+
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 1081, 'Max': 1081},'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 1081, 'Max': 1081},'nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 1081, 'Max': 1081},'nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 1081, 'Max': 1081},'nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'sheetingAplication':'Roof','coverWidth_mm':{'Min': 1081, 'Max': 1081},'nominalThickness_mm':{'Min': 1, 'Max': 1}}
+
+{'colorName':'Natur blank','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'colorName':'Natur blank','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'colorName':'Natur blank','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'colorName':'Natur blank','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+
+{'colorName':'Stucco','nominalThickness_mm':{'Min': 0.35, 'Max': 0.35}}
+{'colorName':'Stucco','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'colorName':'Stucco','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'colorName':'Stucco','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+
+{'materialName':'Alu Natur farbig','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Alu Natur farbig','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Alu Natur farbig','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Alu Natur farbig','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+
+{'materialName':'Stahl','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Stahl','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Stahl','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'sheetingAplication':'Roof','coatingName':'Galvanizado','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'sheetingAplication':'Roof','coatingName':'Galvanizado','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'sheetingAplication':'Roof','coatingName':'Galvanizado','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'sheetingAplication':'Roof','coatingName':'Galvanizado','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+
+{'sheetingAplication':'Roof','coatingName':'Prelacado','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'sheetingAplication':'Roof','coatingName':'Prelacado','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'sheetingAplication':'Roof','coatingName':'Prelacado','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'sheetingAplication':'Roof','coatingName':'Prelacado','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+
+{'sheetingAplication':'Roof','coatingName':'(Plastisol / PVDF / Prisma / Granite HDX / HPS200)','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'sheetingAplication':'Roof','coatingName':'(Plastisol / PVDF / Prisma / Granite HDX / HPS200)','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'sheetingAplication':'Roof','coatingName':'(Plastisol / PVDF / Prisma / Granite HDX / HPS200)','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'sheetingAplication':'Roof','coatingName':'(Plastisol / PVDF / Prisma / Granite HDX / HPS200)','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+{'sheetingAplication':'Roof','coatingName':'Prelacado'}
+{'sheetingAplication':'Roof','coatingName':'Prelacado'}
+{'sheetingAplication':'Roof','coatingName':'Prelacado'}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+
+
+
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+
+
+{'materialName':'FeZn','coatingName':'PES HD „LESK“'}
+{'materialName':'FeZn','coatingName':'PES HD TEXT „MAT“'}
+{'materialName':'FeZn','coatingName':'PES HD TEXT „MAT“ STUCCO'}
+{'materialName':'FeZn','coatingName':'PVDF'}
+{'materialName':'FeZn','coatingName':'PUR/PA'}
+{'materialName':'Al','coatingName':'PES HD „LESK“'}
+{'materialName':'Al','coatingName':'PES HD TEXT „MAT“'}
+{'materialName':'Al','coatingName':'PES HD TEXT „MAT“ STUCCO'}
+{'materialName':'Al','coatingName':'PVDF'}
+{'materialName':'Al','coatingName':'PUR/PA'}
+
+
+
+
+{'materialName':'Acier','coatingName':'Galva S320 GD+Z','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Acier','coatingName':'Galva S320 GD+Z','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'materialName':'Acier','coatingName':'Polyester 25µ','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Acier','coatingName':'Polyester 25µ','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'materialName':'Acier','coatingName':'PVDF/PUR/THD','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Acier','coatingName':'PVDF/PUR/THD','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'materialName':'Inox','coatingName':'Galva S320 GD+Z','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Inox','coatingName':'Galva S320 GD+Z','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'materialName':'Inox','coatingName':'Polyester 25µ','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Inox','coatingName':'Polyester 25µ','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'materialName':'Inox','coatingName':'PVDF/PUR/THD','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Inox','coatingName':'PVDF/PUR/THD','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'materialName':'Alu','coatingName':'Galva S320 GD+Z','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Alu','coatingName':'Galva S320 GD+Z','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'materialName':'Alu','coatingName':'Polyester 25µ','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Alu','coatingName':'Polyester 25µ','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+
+{'materialName':'Alu','coatingName':'PVDF/PUR/THD','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Alu','coatingName':'PVDF/PUR/THD','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+{'colorName':'Natur blank'}
+{'colorName':'Natur blank','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'colorName':'Natur blank','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'colorName':'Natur blank','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'colorName':'Natur blank','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+{'colorName':'Stucco'}
+{'colorName':'Stucco','nominalThickness_mm':{'Min': 0.35, 'Max': 0.35}}
+{'colorName':'Stucco','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'colorName':'Stucco','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'colorName':'Stucco','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+{'materialName':'Alu Natur farbig'}
+{'materialName':'Alu Natur farbig','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Alu Natur farbig','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'materialName':'Alu Natur farbig','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'materialName':'Alu Natur farbig','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+{'materialName':'Stahl'}
+{'materialName':'Stahl','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'materialName':'Stahl','nominalThickness_mm':{'Min': 0.63, 'Max': 0.63}}
+{'materialName':'Stahl','nominalThickness_mm':{'Min': 0.75, 'Max': 0.75}}
+{'materialName':'Stahl','nominalThickness_mm':{'Min': 0.88, 'Max': 0.88}}
+{'materialName':'Stahl','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0}}
+{'coatingName':'Galvanizado'}
+{'sheetingAplication':'Roof','coatingName':'Galvanizado','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'sheetingAplication':'Roof','coatingName':'Galvanizado','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'sheetingAplication':'Roof','coatingName':'Galvanizado','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'sheetingAplication':'Roof','coatingName':'Galvanizado','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+{'sheetingAplication':'Roof','coatingName':'Galvanizado','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+{'coatingName':'Prelacado'}
+{'sheetingAplication':'Roof','coatingName':'Prelacado','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'sheetingAplication':'Roof','coatingName':'Prelacado','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'sheetingAplication':'Roof','coatingName':'Prelacado','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'sheetingAplication':'Roof','coatingName':'Prelacado','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+{'sheetingAplication':'Roof','coatingName':'Prelacado','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+{'coatingName':'(Plastisol / PVDF / Prisma / Granite HDX / HPS200)'}
+{'sheetingAplication':'Roof','coatingName':'(Plastisol / PVDF / Prisma / Granite HDX / HPS200)','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'sheetingAplication':'Roof','coatingName':'(Plastisol / PVDF / Prisma / Granite HDX / HPS200)','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'sheetingAplication':'Roof','coatingName':'(Plastisol / PVDF / Prisma / Granite HDX / HPS200)','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8}}
+{'sheetingAplication':'Roof','coatingName':'(Plastisol / PVDF / Prisma / Granite HDX / HPS200)','nominalThickness_mm':{'Min': 1, 'Max': 1}}
+{'sheetingAplication':'Roof','coatingName':'(Plastisol / PVDF / Prisma / Granite HDX / HPS200)','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2}}
+
+
+
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Standard','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+
+
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Premium','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+
+
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Luxury','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+
+
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Stone','materialName':'Steel','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+
+
+
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Standard','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+
+
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Premium','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+
+
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Luxury','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+
+
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Stone','materialName':'Aluminium','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+
+
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+{'coatingName':'Natural','nominalThickness_mm':{'Min': 1.2, 'Max': 1.2},'coverWidth_mm':{'Min': 1292, 'Max': 1292}}
+
+
+
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Polyester','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Plastisol','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVDF','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'PVC','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Galvanized steel sheets','coatingName':'Without color coating','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+
+
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Polyester','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Aluminum','coatingName':'Without color coating','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+
+
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Mat','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 760, 'Max': 760}}
+
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 836, 'Max': 836}}
+
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 912, 'Max': 912}}
+
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.4, 'Max': 0.4},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.5, 'Max': 0.5},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.6, 'Max': 0.6},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.7, 'Max': 0.7},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.8, 'Max': 0.8},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 0.9, 'Max': 0.9},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+{'materialName':'Stainless steel','coatingName':'Gloss','nominalThickness_mm':{'Min': 1.0, 'Max': 1.0},'coverWidth_mm':{'Min': 1064, 'Max': 1064}}
+
+
+
+
+{'coatingName':'PURMAT', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'PURLAK', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'PURMAX', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'ULTRAMAT® (Arcelor PL)', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'PS25', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'coatingName':'PURMAT', 'nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'PURLAK', 'nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'PURMAX', 'nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'ULTRAMAT® (Arcelor PL)', 'nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+{'coatingName':'PS25', 'nominalThickness_mm':{'Min': 0.7, 'Max': 0.7}}
+
+{'coverWidth_mm':{'Min': 400, 'Max': 400}}
+{'coverWidth_mm':{'Min': 500, 'Max': 500}}
+{'coverWidth_mm':{'Min': 600, 'Max': 600}}
+
+
+
+
+
+{'coatingName':'Polyester glänzend 0,5 mm', 'maxLen_mm':{'Min': 8650, 'Max': 8650}}
+{'coatingName':'Polyester matt 0,5 mm', 'maxLen_mm':{'Min': 8650, 'Max': 8650}}
+{'coatingName':'SSAB Matt 0,5 mm', 'maxLen_mm':{'Min': 8650, 'Max': 8650}}
+{'coatingName':'Granite® Quartz 0,5 mm', 'maxLen_mm':{'Min': 8650, 'Max': 8650}}
+{'coatingName':'Granite® HDX 0,5 mm', 'maxLen_mm':{'Min': 8650, 'Max': 8650}}
+{'coatingName':'Granite® Storm 0,5 mm', 'maxLen_mm':{'Min': 8650, 'Max': 8650}}
+{'coatingName':'verzinkt', 'maxLen_mm':{'Min': 8650, 'Max': 8650}}
+{'coatingName':'Aluminium Matt 0,6 mm', 'maxLen_mm':{'Min': 8650, 'Max': 8650}}
+{'coatingName':'Polyester glänzend 0,5 mm', 'maxLen_mm':{'Min': 10040, 'Max': 10040}}
+{'coatingName':'Polyester matt 0,5 mm', 'maxLen_mm':{'Min': 10040, 'Max': 10040}}
+{'coatingName':'SSAB Matt 0,5 mm', 'maxLen_mm':{'Min': 10040, 'Max': 10040}}
+{'coatingName':'Granite® Quartz 0,5 mm', 'maxLen_mm':{'Min': 10040, 'Max': 10040}}
+{'coatingName':'Granite® HDX 0,5 mm', 'maxLen_mm':{'Min': 10040, 'Max': 10040}}
+{'coatingName':'Granite® Storm 0,5 mm', 'maxLen_mm':{'Min': 10040, 'Max': 10040}}
+{'coatingName':'verzinkt', 'maxLen_mm':{'Min': 10040, 'Max': 10040}}
+{'coatingName':'Aluminium Matt 0,6 mm', 'maxLen_mm':{'Min': 10040, 'Max': 10040}}
+{'coatingName':'Polyester glänzend 0,5 mm', 'maxLen_mm':{'Min': 8000, 'Max': 8000}}
+{'coatingName':'Polyester matt 0,5 mm', 'maxLen_mm':{'Min': 8000, 'Max': 8000}}
+{'coatingName':'SSAB Matt 0,5 mm', 'maxLen_mm':{'Min': 8000, 'Max': 8000}}
+{'coatingName':'Granite® Quartz 0,5 mm', 'maxLen_mm':{'Min': 8000, 'Max': 8000}}
+{'coatingName':'Granite® HDX 0,5 mm', 'maxLen_mm':{'Min': 8000, 'Max': 8000}}
+{'coatingName':'Granite® Storm 0,5 mm', 'maxLen_mm':{'Min': 8000, 'Max': 8000}}
+{'coatingName':'verzinkt', 'maxLen_mm':{'Min': 8000, 'Max': 8000}}
+{'coatingName':'Aluminium Matt 0,6 mm', 'maxLen_mm':{'Min': 8000, 'Max': 8000}}
+{'coatingName':'Polyester glänzend 0,5 mm', 'maxLen_mm':{'Min': 8060, 'Max': 8060}}
+{'coatingName':'Polyester matt 0,5 mm', 'maxLen_mm':{'Min': 8060, 'Max': 8060}}
+{'coatingName':'SSAB Matt 0,5 mm', 'maxLen_mm':{'Min': 8060, 'Max': 8060}}
+{'coatingName':'Granite® Quartz 0,5 mm', 'maxLen_mm':{'Min': 8060, 'Max': 8060}}
+{'coatingName':'Granite® HDX 0,5 mm', 'maxLen_mm':{'Min': 8060, 'Max': 8060}}
+{'coatingName':'Granite® Storm 0,5 mm', 'maxLen_mm':{'Min': 8060, 'Max': 8060}}
+{'coatingName':'verzinkt', 'maxLen_mm':{'Min': 8060, 'Max': 8060}}
+{'coatingName':'Aluminium Matt 0,6 mm', 'maxLen_mm':{'Min': 8060, 'Max': 8060}}
+
+
+
+
+
+
+
+
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Kupari', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Titaanisinkki', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Kupari', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Titaanisinkki', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Kupari', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Titaanisinkki', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Kupari', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Titaanisinkki', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Teräs','coatingName':'Sinkitty', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Teräs','coatingName':'Pural BT', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Teräs','coatingName':'Pural Matta BT', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Teräs','coatingName':'Crown Matta', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Teräs','coatingName':'Sinkitty', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Teräs','coatingName':'Pural BT', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Teräs','coatingName':'Pural Matta BT', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'partName':'Kesto -Konesauma (sileä)','materialName':'Teräs','coatingName':'Crown Matta', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Teräs','coatingName':'Sinkitty', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Teräs','coatingName':'Pural BT', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Teräs','coatingName':'Pural Matta BT', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Teräs','coatingName':'Crown Matta', 'nominalThickness_mm':{'Min': 0.5, 'Max': 0.5}}
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Teräs','coatingName':'Sinkitty', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Teräs','coatingName':'Pural BT', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Teräs','coatingName':'Pural Matta BT', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
+{'partName':'Kesto -Konesauma (aaltoileva)','materialName':'Teräs','coatingName':'Crown Matta', 'nominalThickness_mm':{'Min': 0.6, 'Max': 0.6}}
