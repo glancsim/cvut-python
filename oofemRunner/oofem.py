@@ -82,7 +82,7 @@ with open('test.in', 'w', encoding='utf-8') as file:
 
     for index, beam in enumerate(beams):
         # Formátování řetězce
-        beam_str = f"Beam3d {index+1}   nodes 2    {beam[0]} {beam[1]}    refnode {nodes.shape[0] + index+1}"
+        beam_str = f"Beam3d {index+1}   nodes 2    {int(beam[0])} {int(beam[1])}    refnode {nodes.shape[0] + index+1}"
         # Zápis textu do souboru
         file.write(beam_str + '\n')  # Nodes
 
@@ -160,61 +160,61 @@ with open('test.in', 'w', encoding='utf-8') as file:
     for index, range in enumerate(sectionRange):
         # Formátování řetězce
         stId = stId + 1
-        set_str = f'Set {stId} elementranges {{({range[0]} {range[1]})}}'
+        set_str = f'Set {stId} elementranges {{({int(range[0])} {int(range[1])})}}'
         # Zápis textu do souboru
         file.write(set_str + '\n')
     for index, loadX in enumerate(loadsX):
         stId = stId + 1
         # Formátování řetězce
-        load_str = f'Set {stId} nodes 1 {loadX[0]}'
+        load_str = f'Set {stId} nodes 1 {int(loadX[0])}'
         # Zápis textu do souboru
         file.write(load_str + '\n')
     for index, loadY in enumerate(loadsY):
         stId = stId + 1
         # Formátování řetězce
-        load_str = f'Set {stId} nodes 1 {loadY[0]}'
+        load_str = f'Set {stId} nodes 1 {int(loadY[0])}'
         # Zápis textu do souboru
-        file.write(load_str + '\n') 
+        file.write(load_str + '\n')
     for index, loadZ in enumerate(loadsZ):
         stId = stId + 1
         # Formátování řetězce
-        load_str = f'Set {stId} nodes 1 {loadZ[0]}'
+        load_str = f'Set {stId} nodes 1 {int(loadZ[0])}'
         # Zápis textu do souboru
         file.write(load_str + '\n')
     for index, kinX in enumerate(kinematicX):
         stId = stId + 1
         # Formátování řetězce
-        load_str = f'Set {stId} nodes 1 {kinX[0]}'
+        load_str = f'Set {stId} nodes 1 {int(kinX[0])}'
         # Zápis textu do souboru
         file.write(load_str + '\n')
     for index, kinY in enumerate(kinematicY):
         stId = stId + 1
         # Formátování řetězce
-        load_str = f'Set {stId} nodes 1 {kinY[0]}'
+        load_str = f'Set {stId} nodes 1 {int(kinY[0])}'
         # Zápis textu do souboru
         file.write(load_str + '\n')
     for index, kinZ in enumerate(kinematicZ):
         stId = stId + 1
         # Formátování řetězce
-        load_str = f'Set {stId} nodes 1 {kinZ[0]}'
+        load_str = f'Set {stId} nodes 1 {int(kinZ[0])}'
         # Zápis textu do souboru
         file.write(load_str + '\n')
     for index, kinRx in enumerate(kinematicRx):
         stId = stId + 1
         # Formátování řetězce
-        load_str = f'Set {stId} nodes 1 {kinRx[0]}'
+        load_str = f'Set {stId} nodes 1 {int(kinRx[0])}'
         # Zápis textu do souboru
         file.write(load_str + '\n')
     for index, kinRy in enumerate(kinematicRy):
         stId = stId + 1
         # Formátování řetězce
-        load_str = f'Set {stId} nodes 1 {kinRy[0]}'
+        load_str = f'Set {stId} nodes 1 {int(kinRy[0])}'
         # Zápis textu do souboru
         file.write(load_str + '\n')
     for index, kinRz in enumerate(kinematicRz):
         stId = stId + 1
         # Formátování řetězce
-        load_str = f'Set {stId} nodes 1 {kinRz[0]}'
+        load_str = f'Set {stId} nodes 1 {int(kinRz[0])}'
         # Zápis textu do souboru
         file.write(load_str + '\n')
 
