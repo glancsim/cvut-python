@@ -43,6 +43,9 @@ nodes = oofem['nodes'][0, 0]
 
 refNodes = oofem['refNode'][0, 0]
 
+# Kloubová uvolnění (dofstocondense): matice (ndisc_total × 12), 1 = kondenzovat
+releases = oofem['releases'][0, 0] if 'releases' in oofem.dtype.names else None
+
 nnodes = nodes.shape[0] + refNodes.shape[0]
 
 nbc = loadsX.shape[0] + loadsY.shape[0] + loadsZ.shape[0] + kinematicX.shape[0] + kinematicY.shape[0] + kinematicZ.shape[0] + kinematicRx.shape[0] + kinematicRy.shape[0] + kinematicRz.shape[0]
@@ -81,10 +84,14 @@ with open('test.in', 'w', encoding='utf-8') as file:
     file.write("#Beams"'\n')
 
     for index, beam in enumerate(beams):
-        # Formátování řetězce
-        beam_str = f"Beam3d {index+1}   nodes 2    {int(beam[0])} {int(beam[1])}    refnode {nodes.shape[0] + index+1}"
-        # Zápis textu do souboru
-        file.write(beam_str + '\n')  # Nodes
+        dofs_to_condense = ""
+        if releases is not None:
+            rel = releases[index]
+            cond_dofs = [i + 1 for i, v in enumerate(rel) if v != 0]
+            if cond_dofs:
+                dofs_to_condense = f"    dofstocondense {len(cond_dofs)} {' '.join(map(str, cond_dofs))}"
+        beam_str = f"Beam3d {index+1}   nodes 2    {int(beam[0])} {int(beam[1])}    refnode {nodes.shape[0] + index+1}{dofs_to_condense}"
+        file.write(beam_str + '\n')
 
     file.write("#Sections"'\n')
 
